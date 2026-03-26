@@ -1,0 +1,227 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,400;0,600;0,700;0,800;1,400&display=swap" rel="stylesheet"/>
+  <title>Sethji Matka | Bid Smart Win Big</title>
+  <style>
+    html { scroll-behavior: smooth; }
+    body { font-family: "Plus Jakarta Sans", sans-serif; }
+    @keyframes float {
+      0%   { transform: scale(1.5) translateY(0px); }
+      50%  { transform: scale(1.5) translateY(-20px); }
+      100% { transform: scale(1.5) translateY(0px); }
+    }
+    .animate-float { animation: float 4s ease-in-out infinite; }
+    @keyframes float2 {
+      0%   { transform: translateY(0px); }
+      50%  { transform: translateY(-18px); }
+      100% { transform: translateY(0px); }
+    }
+    .animate-float2 { animation: float2 4s ease-in-out infinite; }
+  </style>
+</head>
+<body class="bg-white text-slate-800">
+
+  <!-- HERO -->
+
+  <section id="home" class="max-w-7xl overflow-hidden mx-auto px-10 py-16 grid lg:grid-cols-2 gap-12 items-center">
+    <div>
+      <span class="bg-green-100 text-green-700 px-4 py-1.5 rounded-full text-xs font-bold uppercase tracking-widest mb-6 inline-block">
+        Your Winning Journey Awaits
+      </span>
+      <h1 class="text-5xl font-extrabold leading-tight mb-6" style="color:#14271a">
+        Place Your Bid <br />
+        <span style="color:#16a34a">Claim Your Prize</span>
+      </h1>
+      <p class="text-slate-500 text-lg mb-8 max-w-lg leading-relaxed">
+        Sethji Matka App brings a fast and engaging bidding experience where you can join live rounds and enjoy seamless gameplay anytime, anywhere.      </p>
+      <!-- Google Play Button -->
+      <button class="group relative overflow-hidden flex items-center gap-3 bg-black border border-white/10 rounded-2xl px-5 py-3 hover:border-white/30 hover:bg-zinc-900 transition-all duration-300 shadow-lg hover:shadow-black/50">
+        <span class="absolute inset-0 -translate-x-full group-hover:translate-x-full transition-transform duration-700 bg-gradient-to-r from-transparent via-white/5 to-transparent"></span>
+        <svg class="w-7 h-7 shrink-0" viewBox="0 0 24 24" fill="none">
+          <path d="M3.18 23.5c.35.2.74.22 1.1.07l12.84-11.5L13.6 8.6 3.18 23.5z" fill="#EA4335"/>
+          <path d="M20.5 10.5c-.6-.34-1.3-.5-1.94-.14l-2.2 1.25 2.06 2.06 2.08-1.17c.88-.5.88-1.5 0-2z" fill="#FBBC04"/>
+          <path d="M3.18.5C2.7.76 2.38 1.28 2.38 2v20c0 .72.32 1.24.8 1.5L13.6 12 3.18.5z" fill="#4285F4"/>
+          <path d="M4.28.43L13.6 8.6l3.52-3.52L4.28.07C3.9-.08 3.5-.06 3.18.5L4.28.43z" fill="#34A853"/>
+        </svg>
+        <div class="flex flex-col items-start leading-tight">
+          <span class="text-white/50 text-[10px] tracking-widest uppercase">Get it on</span>
+          <span class="text-white font-semibold text-base tracking-wide">Google Play</span>
+        </div>
+      </button>
+    </div>
+
+    <div class="relative flex justify-center">
+      <div class="absolute inset-0 rounded-full blur-3xl -z-10" style="background:rgba(212,175,55,0.1)"></div>
+      <img src="assets/heroImg.png" class="animate-float w-11/12" alt="Mobile App" />
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+
+  <section id="about" class="max-w-4xl mx-auto px-6 py-14 text-center">
+    <span class="bg-green-50 shadow-green-400 shadow-sm text-green-700 px-7 py-3 rounded-full text-sm font-bold uppercase mb-6 inline-block">
+      Our Story
+    </span>
+    <h2 class="text-6xl font-extrabold mb-6" style="color:#14271a">
+      Redefining How You
+      <div class="mt-2" style="color:#16a34a">Bid &amp; Win</div>
+    </h2>
+    <p class="font-normal text-slate-600 text-lg leading-relaxed">
+      <b>Sethji Matka</b> is designed to provide a simple and engaging online bidding experience. Our goal is to offer a smooth platform where users can participate in bidding rounds with ease and confidence.    </p>
+  </section>
+
+  <!-- STATS -->
+
+  <section class="max-w-2xl mx-auto px-6 py-8 border-t border-slate-100 flex flex-wrap justify-around gap-8 text-center">
+    <div>
+      <h3 class="text-4xl font-black" style="color:#14271a">50k+</h3>
+      <p class="text-slate-400 font-bold uppercase text-xs tracking-tighter mt-1">Winning Users</p>
+    </div>
+    <div class="w-px h-12 bg-slate-200 hidden md:block"></div>
+    <div>
+      <h3 class="text-4xl font-black" style="color:#16a34a">1M+</h3>
+      <p class="text-slate-400 font-bold uppercase text-xs tracking-tighter mt-1">Auctions Completed</p>
+    </div>
+    <div class="w-px h-12 bg-slate-200 hidden md:block"></div>
+    <div>
+      <h3 class="text-4xl font-black" style="color:#14271a">24/7</h3>
+      <p class="text-slate-400 font-bold uppercase text-xs tracking-tighter mt-1">Live Bidding</p>
+    </div>
+  </section>
+
+  <!-- MINI CARDS -->
+
+  <div class="flex flex-col md:flex-row justify-center max-w-5xl gap-8 mx-auto px-10 py-10">
+    <div class="flex w-full flex-col bg-gray-50 p-7 rounded-[2.5rem] shadow-sm hover:shadow-xl transition-all duration-300 border border-slate-200">
+      <div class="w-14 h-14 rounded-2xl flex items-center justify-center mb-6" style="background-color:#16a34a">
+        <svg class="w-6 h-6 text-white" fill="currentColor" viewBox="0 0 24 24"><path d="M13 2L3 14h7v8l11-12h-8z"/></svg>
+      </div>
+      <h4 class="text-2xl font-bold mb-3" style="color:#14271a">Quick &amp; Smart Bidding</h4>
+      <p class="text-slate-500 leading-relaxed">Our platform is built for speed, allowing you to place bids instantly and participate in auctions without delays.</p>
+    </div>
+    <div class="flex w-full flex-col bg-gray-50 p-7 rounded-[2.5rem] shadow-sm hover:shadow-xl transition-all duration-300 border border-slate-200">
+      <div class="w-14 h-14 rounded-2xl flex items-center justify-center mb-6" style="background-color:#d4af37">
+        <svg class="w-6 h-6 text-white" fill="currentColor" viewBox="0 0 24 24">
+          <path d="M12 2L4 5v6c0 5 3.8 9.7 8 11 4.2-1.3 8-6 8-11V5l-8-3zm-1 13l-3-3 1.4-1.4L11 12.2l4.6-4.6L17 9l-6 6z"/>
+        </svg>
+      </div>
+      <h4 class="text-2xl font-bold mb-3" style="color:#14271a">Safe &amp; Reliable</h4>
+      <p class="text-slate-500 leading-relaxed">All bids on Sethji Matka are handled through a secure and transparent system, ensuring fairness, trust, and complete protection for every user.</p>
+    </div>
+  </div>
+
+  <!-- FEATURES -->
+
+  <section id="features" class="pt-20 pb-40 bg-white mt-10">
+    <div class="max-w-7xl mx-auto px-6">
+      <div class="flex flex-col lg:flex-row gap-16 items-start">
+
+        <!-- Sticky Phone Image -->
+        <div class="lg:w-1/2 lg:sticky lg:top-32 h-fit flex justify-center mt-16">
+          <div class="relative group">
+            <div class="absolute -inset-4 rounded-[4rem] blur-2xl opacity-50 group-hover:opacity-100 transition duration-1000" style="background:linear-gradient(to top right,rgba(22,163,74,0.2),rgba(20,39,26,0.2))"></div>
+            <div class="relative w-full max-w-[640px] overflow-visible">
+              <img src="assets/secondImg.png" class="animate-float scale-150 w-[650px] max-w-none drop-shadow-2xl" alt="App UI"/>
+              <div class="absolute -bottom-6 -right-0 bg-white p-4 rounded-2xl shadow-xl border border-gray-100 hidden md:block">
+                <div class="flex items-center space-x-3">
+                  <div class="w-10 h-10 bg-green-100 text-green-600 rounded-full flex items-center justify-center">
+                    <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24"><path d="M12 1L3 5v6c0 5.55 3.84 10.74 9 12 5.16-1.26 9-6.45 9-12V5l-9-4z"/></svg>
+                  </div>
+                  <div>
+                    <p class="text-[10px] text-gray-400 uppercase font-bold">Verified By</p>
+                    <p class="text-sm font-black" style="color:#14271a">Local Experts</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Feature Cards -->
+        <div class="lg:w-1/2 space-y-12">
+          <div class="space-y-4">
+            <h2 class="text-3xl md:text-4xl font-black leading-tight" style="color:#14271a">
+              One App <br/>
+              <span style="color:#16a34a">Endless Possibilities</span>
+            </h2>
+            <p class="text-gray-500 text-lg">Everything you need is packed inside this <span class="font-bold" style="color:#14271a">simple interface.</span></p>
+          </div>
+
+          <div class="space-y-6">
+            <!-- Card 1 -->
+            <div class="p-8 bg-slate-50 rounded-[2.5rem] border border-transparent hover:border-green-200 hover:shadow-xl transition-all duration-300 cursor-pointer">
+              <div class="w-14 h-14 bg-white rounded-2xl flex items-center justify-center shadow-md mb-6" style="color:#16a34a">
+                <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M9 6.75V15m6-6v8.25m.503 3.498 4.875-2.437c.381-.19.622-.58.622-1.006V4.82c0-.836-.88-1.38-1.628-1.006l-3.869 1.934c-.317.159-.69.159-1.006 0L9.503 3.252a1.125 1.125 0 0 0-1.006 0L3.622 5.689C3.24 5.88 3 6.27 3 6.695V19.18c0 .836.88 1.38 1.628 1.006l3.869-1.934c.317-.159.69-.159 1.006 0l4.994 2.497c.317.158.69.158 1.006 0Z"/>
+                </svg>
+              </div>
+              <h4 class="text-2xl font-black mb-3" style="color:#14271a">Live Result Charts</h4>
+              <p class="text-gray-600 leading-relaxed text-sm">View real-time matka results, historical charts, and panel data all in one place — always accurate, always updated.</p>
+            </div>
+            <!-- Card 2 -->
+            <div class="p-8 bg-slate-50 rounded-[2.5rem] border border-transparent hover:border-blue-200 hover:bg-white hover:shadow-xl transition-all duration-300 cursor-pointer">
+              <div class="w-14 h-14 bg-white rounded-2xl flex items-center justify-center shadow-md mb-6" style="color:#14271a">
+                <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M15 10.5a3 3 0 1 1-6 0 3 3 0 0 1 6 0Z"/>
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M19.5 10.5c0 7.142-7.5 11.25-7.5 11.25S4.5 17.642 4.5 10.5a7.5 7.5 0 1 1 15 0Z"/>
+                </svg>
+              </div>
+              <h4 class="text-2xl font-black mb-3" style="color:#14271a">Smart Number Guessing</h4>
+              <p class="text-gray-600 leading-relaxed text-sm">Our algorithm analyses historical patterns to give you smart number suggestions — not just random picks.</p>
+            </div>
+            <!-- Card 3 -->
+            <div class="p-8 bg-slate-50 rounded-[2.5rem] border border-transparent hover:border-green-200 hover:bg-white hover:shadow-xl transition-all duration-300 cursor-pointer">
+              <div class="w-14 h-14 bg-white rounded-2xl flex items-center justify-center shadow-md mb-6" style="color:#16a34a">
+                <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="m3.75 13.5 10.5-11.25L12 10.5h8.25L9.75 21.75 12 13.5H3.75Z"/>
+                </svg>
+              </div>
+              <h4 class="text-2xl font-black mb-3" style="color:#14271a">Instant Bid Placement</h4>
+              <p class="text-gray-600 leading-relaxed text-sm">Place bids in seconds with a clean, one-tap interface. No confusion, no delays — just fast and easy bidding.</p>
+            </div>
+            <!-- Card 4 -->
+            <div class="p-8 bg-slate-50 rounded-[2.5rem] border border-transparent hover:border-blue-200 hover:bg-white hover:shadow-xl transition-all duration-300 cursor-pointer">
+              <div class="w-14 h-14 bg-white rounded-2xl flex items-center justify-center shadow-md mb-6" style="color:#14271a">
+                <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M9 12.75 11.25 15 15 9.75m-3-7.036A11.959 11.959 0 0 1 3.598 6 11.99 11.99 0 0 0 3 9.749c0 5.592 3.824 10.29 9 11.623 5.176-1.332 9-6.03 9-11.622 0-1.31-.21-2.571-.598-3.751h-.152c-3.196 0-6.1-1.248-8.25-3.285Z"/>
+                </svg>
+              </div>
+              <h4 class="text-2xl font-black mb-3" style="color:#14271a">Verified &amp; Trusted</h4>
+              <p class="text-gray-600 leading-relaxed text-sm">Every result is verified and every transaction is secure. Play with complete peace of mind on Sethji Matka.</p>
+            </div>
+            <!-- Card 5 -->
+            <div class="p-8 bg-slate-50 rounded-[2.5rem] border border-transparent hover:border-green-200 hover:bg-white hover:shadow-xl transition-all duration-300 cursor-pointer">
+              <div class="w-14 h-14 bg-white rounded-2xl flex items-center justify-center shadow-md mb-6" style="color:#16a34a">
+                <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M12 6v12m-3-2.818.879.659c1.171.879 3.07.879 4.242 0 1.172-.879 1.172-2.303 0-3.182C13.536 12.219 12.768 12 12 12c-.725 0-1.45-.22-2.003-.659-1.106-.879-1.106-2.303 0-3.182s2.9-.879 4.006 0l.415.33M21 12a9 9 0 1 1-18 0 9 9 0 0 1 18 0Z"/>
+                </svg>
+              </div>
+              <h4 class="text-2xl font-black mb-3" style="color:#14271a">Transparent Payouts</h4>
+              <p class="text-gray-600 leading-relaxed text-sm">No hidden cuts, no surprise deductions. Win and receive exactly what you were promised — every single time.</p>
+            </div>
+          </div>
+
+          <div class="pt-6">
+            <button class="w-full text-white py-5 rounded-[2rem] font-black text-lg hover:opacity-90 transition-all shadow-lg tracking-widest" style="background-color:#14271a">
+              Experience it now
+            </button>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- SCRIPTS -->
+  <script src="components/navbar.js"></script>
+  <script src="components/footer.js"></script>
+  <script>
+    renderNavbar('home');
+    renderFooter();
+  </script>
+</body>
+</html>
